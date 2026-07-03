@@ -96,7 +96,7 @@ export function HeroScene() {
           anchorX="center"
           anchorY="middle"
         >
-          Ingeniero Informático
+          Curriculum Vitae
         </Text>
       </Float>
 

@@ -2,7 +2,7 @@ import type { Profile } from '../types/content.types';
 
 export const profile: Profile = {
   name: 'Marco Antonio',
-  title: 'Ingeniero Informático',
+  title: 'Curriculum Vitae',
   subtitle: 'Estudiante de último año · Titulado en Sistemas Informáticos',
   summary:
     'Estudiante de último año de Ingeniería Informática y titulado en Sistemas Informáticos (2025), con experiencia en docencia, desarrollo de software, redes, robótica y automatización mediante inteligencia artificial. Persona responsable, comprometida y perseverante, con facilidad para el trabajo en equipo, el aprendizaje continuo y la resolución de problemas. He participado en congresos, competencias de programación y seguridad informática, además de desarrollar actividades de capacitación y divulgación tecnológica. Cuento con nivel de inglés técnico B2 y una fuerte orientación hacia la innovación tecnológica.',

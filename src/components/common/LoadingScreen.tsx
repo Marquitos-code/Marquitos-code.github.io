@@ -75,7 +75,7 @@ export function LoadingScreen() {
                 textTransform: 'uppercase',
               }}
             >
-              Ingeniero Informático
+              Curriculum Vitae
             </p>
           </motion.div>
 
