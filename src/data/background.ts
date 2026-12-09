@@ -40,8 +40,8 @@ export const studies: Study[] = [
 
 export const talks: Text[] = [
   {
-    es: 'Expositor en FLISOL 2026: “OpenClaw: IA y Software Libre para la Automatización de Tareas”.',
-    en: 'Speaker at FLISOL 2026: “OpenClaw: AI and Free Software for Task Automation”.',
+    es: 'Expositor y parte del equipo organizador de FLISOL 2026. Charla: “OpenClaw: IA y Software Libre para la Automatización de Tareas”.',
+    en: 'Speaker and member of the organizing team at FLISOL 2026. Talk: “OpenClaw: AI and Free Software for Task Automation”.',
   },
   {
     es: 'Expositor en el Congreso Boliviano de Ciencias de la Computación, CCBOL 2025, en Oruro.',

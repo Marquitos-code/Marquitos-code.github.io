@@ -28,7 +28,7 @@ export const jobs: Job[] = [
     ],
   },
   {
-    period: { es: '2024 – 2025', en: '2024 – 2025' },
+    period: { es: '2024 – diciembre de 2025', en: '2024 – December 2025' },
     role: { es: 'Auxiliar de docencia', en: 'Teaching assistant' },
     place: {
       es: 'Ingeniería Informática, Universidad Nacional “Siglo XX”, Llallagua',

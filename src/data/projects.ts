@@ -232,6 +232,7 @@ export const smallProjects: SmallProject[] = [
       en: 'In development. It finds the answer in a business’s own data and replies to its customers.',
     },
     tech: 'Node.js, WhatsApp Cloud API, Gemini API, RAG',
+    link: { label: { es: 'Ver código', en: 'See code' }, href: 'https://github.com/Dev-Marquitos/asistente-whatsapp' },
   },
   {
     id: 'radar',
@@ -242,6 +243,7 @@ export const smallProjects: SmallProject[] = [
       en: 'It collects offers from three job boards and shows on a dashboard which technologies they ask for most.',
     },
     tech: 'Python, SQLite, REST, JavaScript',
+    link: { label: { es: 'Ver código', en: 'See code' }, href: 'https://github.com/Dev-Marquitos/radar-empleos' },
   },
   {
     id: 'revisor',
@@ -252,6 +254,7 @@ export const smallProjects: SmallProject[] = [
       en: 'It runs eleven checks on a website, grades it from A to F and explains how to fix what is missing.',
     },
     tech: 'Python, HTTP, TLS, CSP',
+    link: { label: { es: 'Ver código', en: 'See code' }, href: 'https://github.com/Dev-Marquitos/revisor-web' },
   },
   {
     id: 'portafolio',
@@ -298,6 +301,26 @@ export const smallProjects: SmallProject[] = [
       en: 'Co-authored paper, accepted at the CCBOL 2025 conference.',
     },
     tech: 'ESP8266, PHP, MySQL',
+  },
+  {
+    id: 'farmacia',
+    year: '2025',
+    title: { es: 'Inventario de farmacia', en: 'Pharmacy inventory' },
+    summary: {
+      es: 'Trabajo en equipo. App de demostración que avisa qué productos tienen poco stock o están por vencer.',
+      en: 'Team project. Demo app that shows which products are low on stock or about to expire.',
+    },
+    tech: 'Flutter, Dart, Provider',
+  },
+  {
+    id: 'posgrado',
+    year: '2025',
+    title: { es: 'Sitio de Posgrado UNSXX, prototipo', en: 'UNSXX graduate school site, a prototype' },
+    summary: {
+      es: 'Trabajo en equipo. Catálogo de programas, inscripción en línea y panel del estudiante, con datos de ejemplo.',
+      en: 'Team project. Program catalog, online enrollment and student dashboard, with sample data.',
+    },
+    tech: 'Astro, TypeScript, Tailwind CSS',
   },
   {
     id: 'juego',
