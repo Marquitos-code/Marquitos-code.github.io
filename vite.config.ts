@@ -1,17 +1,19 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
-import tailwindcss from '@tailwindcss/vite'
+import react from '@vitejs/plugin-react';
+import { defineConfig, type Plugin } from 'vite';
 
-// https://vite.dev/config/
+/** GitHub Pages no permite poner cabeceras: la política de seguridad va en el HTML, solo en la versión final. */
+const securityPolicy: Plugin = {
+  name: 'security-policy',
+  apply: 'build',
+  transformIndexHtml: (html) =>
+    html.replace(
+      '<meta charset="UTF-8" />',
+      `$&
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />`,
+    ),
+};
+
 export default defineConfig({
-  plugins: [
-    react(),
-    tailwindcss(),
-  ],
+  plugins: [react(), securityPolicy],
   base: './',
-  build: {
-    target: 'esnext',
-    minify: 'terser',
-  },
-  assetsInclude: ['**/*.glb', '**/*.gltf', '**/*.hdr'],
-})
+});

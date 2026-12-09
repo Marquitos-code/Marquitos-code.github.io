@@ -1,23 +1,25 @@
-import type { Profile } from '../types/content.types';
-
-export const profile: Profile = {
-  name: 'Marco Antonio',
-  title: 'Curriculum Vitae',
-  subtitle: 'Estudiante de último año · Titulado en Sistemas Informáticos',
-  summary:
-    'Estudiante de último año de Ingeniería Informática y titulado en Sistemas Informáticos (2025), con experiencia en docencia, desarrollo de software, redes, robótica y automatización mediante inteligencia artificial. Persona responsable, comprometida y perseverante, con facilidad para el trabajo en equipo, el aprendizaje continuo y la resolución de problemas. He participado en congresos, competencias de programación y seguridad informática, además de desarrollar actividades de capacitación y divulgación tecnológica. Cuento con nivel de inglés técnico B2 y una fuerte orientación hacia la innovación tecnológica.',
-  objective:
-    'Desarrollarme profesionalmente en el área de Ingeniería Informática, aportando mis conocimientos en desarrollo de software, inteligencia artificial, redes y automatización. Busco adquirir experiencia en proyectos innovadores, contribuir al crecimiento de la organización y continuar fortaleciendo mis competencias técnicas y profesionales.',
-  location: 'Llallagua, Potosí, Bolivia',
-  email: 'marcocalizaya600@gmail.com',
+export const profile = {
+  name: 'Marco Antonio Calizaya Laura',
+  shortName: 'Marco Calizaya',
+  nameLines: ['Marco Antonio', 'Calizaya Laura'],
+  roles: [
+    { es: 'Ingeniero Informático', en: 'Computer engineer' },
+    { es: 'Desarrollador full stack', en: 'Full stack developer' },
+    { es: 'IA y automatización', en: 'AI and automation' },
+  ],
+  pitch: {
+    es: 'Creo sistemas web, apps móviles y experiencias 3D, y automatizo tareas con agentes de IA. Hago el proyecto completo, de la base de datos a la pantalla.',
+    en: 'I build web systems, mobile apps and 3D experiences, and I automate tasks with AI agents. I do the whole project, from the database to the screen.',
+  },
+  place: 'Llallagua, Potosí, Bolivia',
+  email: 'milanesadev@gmail.com',
   phone: '+591 68405191',
-  languages: [
-    { name: 'Español', level: 'Nativo' },
-    { name: 'Inglés Técnico', level: 'B2' },
-  ],
-  socials: [
-    { name: 'Email', url: 'mailto:marcocalizaya600@gmail.com', icon: '✉️' },
-    { name: 'GitHub', url: 'https://github.com/', icon: '💻' },
-    { name: 'LinkedIn', url: 'https://linkedin.com/', icon: '🔗' },
-  ],
+  whatsapp: 'https://wa.me/59168405191',
+  github: 'https://github.com/Dev-Marquitos',
+  linkedin: 'https://www.linkedin.com/in/marco-antonio-calizaya-laura-796888374',
+  source: 'https://github.com/Marquitos-code/Marquitos-code.github.io',
+  cv: {
+    es: 'cv/Marco_Calizaya_CV_ES.pdf',
+    en: 'cv/Marco_Calizaya_CV_EN.pdf',
+  },
 };

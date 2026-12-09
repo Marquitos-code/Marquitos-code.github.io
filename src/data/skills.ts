@@ -1,75 +1,170 @@
-import type { SkillCategory, SoftSkill } from '../types/content.types';
+import type { Skill, Text } from '../types';
 
-export const technicalSkills: readonly SkillCategory[] = [
-  {
-    name: 'Desarrollo Web',
-    icon: '🌐',
-    skills: [
-      { name: 'React', level: 85 },
-      { name: 'TypeScript', level: 80 },
-      { name: 'HTML/CSS', level: 90 },
-      { name: 'Three.js', level: 70 },
-      { name: 'Tailwind CSS', level: 85 },
-    ],
+/** Lugares que no son proyectos pero también respaldan una tecnología. */
+export const otherPlaces: Record<string, { label: Text; href: string }> = {
+  cooperativa: {
+    label: { es: 'Prácticas en la Cooperativa “Asunción”', en: 'Internship at Cooperativa “Asunción”' },
+    href: '#experiencia',
   },
-  {
-    name: 'Programación',
-    icon: '💻',
-    skills: [
-      { name: 'Python', level: 80 },
-      { name: 'JavaScript', level: 85 },
-      { name: 'Java', level: 75 },
-      { name: 'C/C++', level: 70 },
-    ],
+  robotica: { label: { es: 'Cursos de robótica y redes', en: 'Robotics and networking courses' }, href: '#experiencia' },
+  icpc: { label: { es: 'Competencias ICPC', en: 'ICPC contests' }, href: '#formacion' },
+  ctf: {
+    label: { es: 'Mención en Seguridad Informática y competencias CTF', en: 'Information Security specialization and CTF contests' },
+    href: '#formacion',
   },
-  {
-    name: 'Bases de Datos',
-    icon: '🗄️',
-    skills: [
-      { name: 'MySQL', level: 80 },
-      { name: 'PostgreSQL', level: 75 },
-      { name: 'MongoDB', level: 65 },
-    ],
-  },
-  {
-    name: 'Inteligencia Artificial',
-    icon: '🤖',
-    skills: [
-      { name: 'Automatización con IA', level: 80 },
-      { name: 'Herramientas de IA', level: 85 },
-      { name: 'Prompt Engineering', level: 80 },
-    ],
-  },
-  {
-    name: 'Redes & Sistemas',
-    icon: '🔧',
-    skills: [
-      { name: 'Redes de Computadoras', level: 75 },
-      { name: 'Android Studio', level: 65 },
-      { name: 'Robótica', level: 70 },
-      { name: 'Soporte Técnico', level: 80 },
-    ],
-  },
-  {
-    name: 'Investigación',
-    icon: '📝',
-    skills: [
-      { name: 'Artículos Científicos', level: 75 },
-      { name: 'Gestión de Redes Sociales', level: 70 },
-    ],
-  },
-] as const;
+};
 
-export const softSkills: readonly SoftSkill[] = [
-  { name: 'Responsabilidad', icon: '✅' },
-  { name: 'Trabajo en equipo', icon: '🤝' },
-  { name: 'Aprendizaje continuo', icon: '📚' },
-  { name: 'Resolución de problemas', icon: '🧩' },
-  { name: 'Pensamiento analítico', icon: '🔍' },
-  { name: 'Organización', icon: '📋' },
-  { name: 'Adaptabilidad', icon: '🔄' },
-  { name: 'Comunicación efectiva', icon: '💬' },
-  { name: 'Compromiso', icon: '💪' },
-  { name: 'Capacidad para enseñar', icon: '🎓' },
-  { name: 'Perseverancia', icon: '🏔️' },
-] as const;
+export const skillGroups: { title: Text; skills: Skill[] }[] = [
+  {
+    title: { es: 'IA y automatización', en: 'AI and automation' },
+    skills: [
+      { name: { es: 'Agentes de IA con OpenClaw', en: 'AI agents with OpenClaw' }, usedIn: ['agente'] },
+      { name: { es: 'Modelos locales con Ollama', en: 'Local models with Ollama' }, usedIn: ['agente'] },
+      { name: { es: 'Automatización de WhatsApp con IA', en: 'WhatsApp automation with AI' }, usedIn: ['whatsapp'] },
+      { name: 'Telegram Bot API', usedIn: ['vacaciones'] },
+      { name: 'Webhooks', usedIn: ['vacaciones', 'whatsapp'] },
+      { name: { es: 'Voz neuronal (TTS)', en: 'Neural voice (TTS)' }, usedIn: ['museo'] },
+      { name: { es: 'Búsqueda de información (BM25)', en: 'Information retrieval (BM25)' }, usedIn: ['museo'] },
+      { name: 'Claude Code' },
+      { name: 'Google Antigravity' },
+      { name: 'MCP' },
+    ],
+  },
+  {
+    title: { es: 'Modelos de IA', en: 'AI models' },
+    skills: [
+      { name: 'ChatGPT' },
+      { name: 'Claude' },
+      { name: 'Gemini' },
+      { name: 'GitHub Copilot' },
+      { name: 'DeepSeek' },
+      { name: 'Llama' },
+      { name: 'Mistral' },
+      { name: 'MiniMax', usedIn: ['agente'] },
+    ],
+  },
+  {
+    title: { es: 'Lenguajes', en: 'Languages' },
+    skills: [
+      { name: 'C#', usedIn: ['monitor', 'juego'] },
+      { name: 'TypeScript', usedIn: ['monitor', 'museo', 'portafolio'] },
+      { name: 'JavaScript', usedIn: ['vacaciones', 'whatsapp', 'radar', 'eie', 'asoce'] },
+      { name: 'PHP', usedIn: ['vacaciones', 'iot'] },
+      { name: 'Python', usedIn: ['museo', 'radar', 'revisor'] },
+      { name: 'Java', usedIn: ['icpc'] },
+      { name: 'Kotlin', usedIn: ['radio'] },
+      { name: 'Dart', usedIn: ['radio'] },
+      { name: 'C++', usedIn: ['iot'] },
+      { name: 'SQL', usedIn: ['vacaciones', 'radar', 'iot'] },
+      { name: { es: 'HTML5 y CSS3', en: 'HTML5 and CSS3' }, usedIn: ['asoce', 'eie', 'portafolio'] },
+    ],
+  },
+  {
+    title: { es: 'Backend', en: 'Backend' },
+    skills: [
+      { name: '.NET 8', usedIn: ['monitor'] },
+      { name: 'ASP.NET Core', usedIn: ['monitor'] },
+      { name: 'Entity Framework Core', usedIn: ['monitor'] },
+      { name: 'MediatR', usedIn: ['monitor'] },
+      { name: 'FluentValidation', usedIn: ['monitor'] },
+      { name: 'Quartz.NET', usedIn: ['monitor'] },
+      { name: { es: 'APIs REST', en: 'REST APIs' }, usedIn: ['monitor', 'radar'] },
+      { name: 'PHP 8 (MVC)', usedIn: ['vacaciones'] },
+      { name: 'Windows Forms' },
+      { name: 'CodeIgniter' },
+      { name: 'Laravel' },
+      { name: 'Node.js', usedIn: ['agente', 'whatsapp'] },
+    ],
+  },
+  {
+    title: { es: 'Frontend', en: 'Frontend' },
+    skills: [
+      { name: 'React', usedIn: ['monitor', 'museo', 'portafolio', 'spots'] },
+      { name: 'Vite', usedIn: ['monitor', 'museo', 'portafolio'] },
+      { name: 'Tailwind CSS', usedIn: ['monitor', 'museo'] },
+      { name: 'Bootstrap', usedIn: ['vacaciones'] },
+      { name: 'TanStack Query', usedIn: ['monitor'] },
+      { name: 'Recharts', usedIn: ['monitor'] },
+      { name: 'Zustand', usedIn: ['museo', 'portafolio'] },
+      { name: 'Angular' },
+    ],
+  },
+  {
+    title: { es: '3D y multimedia', en: '3D and media' },
+    skills: [
+      { name: 'Three.js', usedIn: ['museo', 'eie', 'portafolio'] },
+      { name: 'React Three Fiber', usedIn: ['museo', 'portafolio'] },
+      { name: 'WebGL', usedIn: ['portafolio', 'museo'] },
+      { name: 'Model Viewer', usedIn: ['eie'] },
+      { name: 'GSAP', usedIn: ['museo'] },
+      { name: 'Framer Motion', usedIn: ['museo'] },
+      { name: 'Remotion', usedIn: ['spots'] },
+      { name: 'Unity', usedIn: ['juego'] },
+    ],
+  },
+  {
+    title: { es: 'Móvil', en: 'Mobile' },
+    skills: [{ name: 'Flutter', usedIn: ['radio'] }, { name: 'Android', usedIn: ['radio'] }, { name: 'Android Studio' }],
+  },
+  {
+    title: { es: 'Bases de datos', en: 'Databases' },
+    skills: [
+      { name: 'MariaDB', usedIn: ['vacaciones'] },
+      { name: 'MySQL', usedIn: ['iot'] },
+      { name: 'SQLite', usedIn: ['monitor', 'radar'] },
+      { name: 'SQL Server' },
+      { name: 'PostgreSQL' },
+    ],
+  },
+  {
+    title: { es: 'Redes, sistemas y seguridad', en: 'Networks, systems and security' },
+    skills: [
+      { name: { es: 'Ciberseguridad', en: 'Cybersecurity' }, usedIn: ['revisor', 'ctf'] },
+      { name: 'Linux (Ubuntu, Debian)', usedIn: ['agente'] },
+      { name: 'Windows', usedIn: ['cooperativa'] },
+      { name: 'TCP/IP', usedIn: ['cooperativa', 'monitor', 'robotica'] },
+      { name: { es: 'Cableado UTP', en: 'UTP cabling' }, usedIn: ['cooperativa'] },
+      { name: { es: 'Videovigilancia (DVR/NVR)', en: 'Video surveillance (DVR/NVR)' }, usedIn: ['cooperativa'] },
+      { name: 'Cisco Packet Tracer' },
+      { name: 'VirtualBox' },
+      { name: 'VMware' },
+      { name: 'Proxmox' },
+      { name: 'Cloudflare Tunnel' },
+    ],
+  },
+  {
+    title: { es: 'Electrónica e IoT', en: 'Electronics and IoT' },
+    skills: [
+      { name: 'ESP8266', usedIn: ['iot'] },
+      { name: { es: 'Sensores', en: 'Sensors' }, usedIn: ['iot'] },
+      { name: 'Arduino', usedIn: ['robotica'] },
+      { name: { es: 'Reparación de hardware', en: 'Hardware repair' }, usedIn: ['cooperativa'] },
+    ],
+  },
+  {
+    title: { es: 'Métodos y herramientas', en: 'Practices and tools' },
+    skills: [
+      { name: 'Scrum', usedIn: ['vacaciones'] },
+      { name: 'UML', usedIn: ['vacaciones'] },
+      { name: { es: 'Modelado de datos', en: 'Data modeling' }, usedIn: ['vacaciones'] },
+      { name: { es: 'Pruebas automatizadas', en: 'Automated testing' }, usedIn: ['vacaciones', 'radio', 'radar', 'revisor'] },
+      { name: 'Clean Architecture', usedIn: ['monitor'] },
+      { name: 'CQRS', usedIn: ['monitor'] },
+      { name: { es: 'Git y GitHub', en: 'Git and GitHub' }, usedIn: ['museo', 'portafolio'] },
+      { name: 'Visual Studio' },
+      { name: 'VS Code' },
+      { name: 'NetBeans' },
+      { name: 'XAMPP' },
+    ],
+  },
+  {
+    title: { es: 'Aprendiendo ahora', en: 'Learning now' },
+    skills: [
+      { name: 'Docker' },
+      { name: 'GitHub Actions (CI/CD)', usedIn: ['portafolio'] },
+      { name: 'AWS' },
+      { name: 'n8n' },
+      { name: { es: 'RAG con embeddings', en: 'RAG with embeddings' }, usedIn: ['whatsapp'] },
+    ],
+  },
+];
